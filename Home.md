@@ -20,3 +20,8 @@ The brief requires us to state which member was assigned which requirement.
 pip install -r requirements.txt
 python main.py
 ```
+## R3 - destructible barriers (Yusaf Ali)
+
+- [[R3 - Destructible Barriers]]
+- [[R3 - Development Log]]
+- [[R3 - Barriers (Screenshots - Evidence)]]
