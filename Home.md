@@ -22,6 +22,6 @@ python main.py
 ```
 ## R3 - destructible barriers (Yusaf Ali)
 
-- [[R3 - Destructible Barriers]]
-- [[R3 - Development Log]]
-- [[R3 - Barriers (Screenshots - Evidence)]]
+- [[R3-Destructible Barriers]]
+- [[R3-Development Log]]
+- [[R3-Barriers (Screenshots - Evidence)]]
