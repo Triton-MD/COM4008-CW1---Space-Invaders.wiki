@@ -20,8 +20,8 @@ The brief requires us to state which member was assigned which requirement.
 pip install -r requirements.txt
 python main.py
 ```
-## R3 - destructible barriers (Yusaf Ali)
+## R3 - Destructible Barriers (Yusaf Ali)
 
-- [[R3-Destructible Barriers]]
-- [[R3-Development Log]]
-- [[R3-Barriers (Screenshots - Evidence)]]
+- [Technical Documentation](https://github.com/Triton-MD/COM4008-CW1---Space-Invaders/wiki/R3-%E2%80%90-Development-Log)
+- [Development Log](https://github.com/Triton-MD/COM4008-CW1---Space-Invaders/wiki/R3-%E2%80%90-Development-Log)
+- [Screenshot Evidence](https://github.com/Triton-MD/COM4008-CW1---Space-Invaders/wiki/R3-%E2%80%90-Barriers-(Screenshots-%E2%80%90-Evidence))
